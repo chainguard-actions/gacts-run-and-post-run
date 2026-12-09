@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.4.4 | [`v1.4.4`](https://github.com/chainguard-actions/gacts-run-and-post-run/tree/v1.4.4) | [`598d7a8`](https://github.com/gacts/run-and-post-run/commit/598d7a875d5620e0457490555b5e18e46082aa47) | [`HARDENING.md`](https://github.com/chainguard-actions/gacts-run-and-post-run/blob/v1.4.4/HARDENING.md) |
 | v1.4.5 | [`v1.4.5`](https://github.com/chainguard-actions/gacts-run-and-post-run/tree/v1.4.5) | [`fc65038`](https://github.com/gacts/run-and-post-run/commit/fc6503862aba998e2f2123225ad63c09a92ed46e) | [`HARDENING.md`](https://github.com/chainguard-actions/gacts-run-and-post-run/blob/v1.4.5/HARDENING.md) |
 | v1.5.0 | [`v1.5.0`](https://github.com/chainguard-actions/gacts-run-and-post-run/tree/v1.5.0) | [`0af4f1e`](https://github.com/gacts/run-and-post-run/commit/0af4f1e29c809efef1cc51a443b4fbaa7c260414) | [`HARDENING.md`](https://github.com/chainguard-actions/gacts-run-and-post-run/blob/v1.5.0/HARDENING.md) |
+| v2.0.0 | [`v2.0.0`](https://github.com/chainguard-actions/gacts-run-and-post-run/tree/v2.0.0) | [`0c4e346`](https://github.com/gacts/run-and-post-run/commit/0c4e346fbf5a0441c28435d804613aa2b3e8ba3d) | [`HARDENING.md`](https://github.com/chainguard-actions/gacts-run-and-post-run/blob/v2.0.0/HARDENING.md) |
 
 ## Privacy
 
